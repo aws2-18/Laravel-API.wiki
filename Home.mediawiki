@@ -1,0 +1,1 @@
+LARAVEL-API es una aplicación web, que nos permite consultar todos los puntos WiFi de un distrito.
