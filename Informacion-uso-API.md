@@ -29,7 +29,8 @@ Actualmente tenemos la siguiente llamada a la API
 
 <h2>Links</h2>
 <ul>
-<li><a href="https://github.com/aws2-18/Laravel-API/blob/master/routes/api.php">Api  </a></li>
-<li>Seeder</li>
-<li>Migrations</li>
+<li><a href="https://github.com/aws2-18/Laravel-API/blob/master/routes/api.php">Api</a></li>
+<li><a href="https://github.com/aws2-18/Laravel-API/blob/master/database/seeds/PuntsWifiSeeder.php">Seeder</a></li>
+<li><a href="https://github.com/aws2-18/Laravel-API/blob/master/database/migrations/2017_13_11_000000_create_PuntsWifi_table.php">Migrations</a></li>
+<li><a href="https://github.com/aws2-18/Laravel-API/blob/master/punts_wifi.csv">Archivo CSV</a></li>
 </ul>
