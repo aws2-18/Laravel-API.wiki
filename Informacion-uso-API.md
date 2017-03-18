@@ -26,3 +26,10 @@ Actualmente tenemos la siguiente llamada a la API
   </tr>
  </tbody>
 </table>
+
+<h2>Links</h2>
+<ul>
+<li>Api <a href="https://github.com/aws2-18/Laravel-API/blob/master/routes/api.php"> </a></li>
+<li>Seeder</li>
+<li>Migrations</li>
+</ul>
