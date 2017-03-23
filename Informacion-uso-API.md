@@ -4,7 +4,7 @@ Actualmente tenemos la siguiente llamada a la API
   <li>/api/distrito/{nombre}</li>
 </ul>
 
-<h2>Request</h2>
+<h2>Consultas de la API</h2>
 
 <table>
  <tbody>
