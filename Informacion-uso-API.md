@@ -9,10 +9,10 @@ Actualmente tenemos la siguiente llamada a la API
 <table>
  <tbody>
   <tr>
-   <th colspan="3">Request</th>
+   <th colspan="3">Filtrar por distrito</th>
   </tr>
   <tr>
-   <th colspan="3"> GET /api/distrito/{nombre}</th>
+   <th colspan="3"> GET /api/distrito/{nombredistrito}</th>
   </tr>
   <tr>
    <th>Param</th>
@@ -20,12 +20,34 @@ Actualmente tenemos la siguiente llamada a la API
    <th>Description</th>
   </tr>
   <tr>
-   <td>{nombre}</td>
+   <td>{nombredistrito}</td>
    <td>String</td>
    <td>Nombre del distrito que queremos filtrar</td>
   </tr>
  </tbody>
 </table>
+
+<table>
+ <tbody>
+  <tr>
+   <th colspan="3">Filtrar por barrio</th>
+  </tr>
+  <tr>
+   <th colspan="3"> GET /api/barrio/{nombrebarrio}</th>
+  </tr>
+  <tr>
+   <th>Param</th>
+   <th>Values</th>
+   <th>Description</th>
+  </tr>
+  <tr>
+   <td>{nombrebarrio}</td>
+   <td>String</td>
+   <td>Nombre del barrioque queremos filtrar</td>
+  </tr>
+ </tbody>
+</table>
+
 
 <h2>Links</h2>
 <ul>
